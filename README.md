@@ -1,4 +1,4 @@
-Personal Portfolio Website
+## Personal Portfolio Website ##
 
 This repository contains my personal portfolio website built using HTML, CSS, and JavaScript. The project is inspired by a YouTube tutorial and customized to showcase my skills, projects, and basic information as a web developer.
 
